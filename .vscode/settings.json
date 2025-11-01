@@ -1,0 +1,26 @@
+{
+    "git.enabled": true,
+    "git.autofetch": true,
+    "nrf-connect.applications": [
+        "${workspaceFolder}"
+    ],
+    "extensions.ignoreRecommendations": true,
+    "cmake.configureOnOpen": false,
+    "cmake.autoSelectActiveFolder": false,
+    "cmake.showOptionsMovedNotification": false,
+    "extensions.disabledExtensions": ["ms-vscode.cmake-tools"],
+    "C_Cpp.default.compileCommands": "${workspaceFolder}/build/npm1300_watchdog_test/compile_commands.json",
+    "C_Cpp.default.browse.path": [
+        "${workspaceFolder}/**"
+    ],
+    "C_Cpp.default.intelliSenseMode": "gcc-arm",
+    "C_Cpp.default.cStandard": "c99",
+    "C_Cpp.default.cppStandard": "c++17",
+    "C_Cpp.errorSquiggles": "enabled",
+    "C_Cpp.autocomplete": "default",
+    "C_Cpp.suggestSnippets": true,
+    "files.associations": {
+        "*.overlay": "dts",
+        "*.keymap": "dts"
+    }
+}

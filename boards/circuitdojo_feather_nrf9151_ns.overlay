@@ -1,0 +1,35 @@
+
+/ {
+    chosen {
+      
+    };
+};
+ 
+ 
+ &i2c2 {
+	npm1300_pmic: pmic@6b {
+		compatible = "nordic,npm1300";
+		reg = <0x6b>;
+		
+		npm1300_wdt: npm1300_wdt {
+			compatible = "nordic,npm1300-wdt";
+			status = "okay";
+		};
+		
+		npm1300_leds: leds {
+			compatible = "nordic,npm1300-led";
+			nordic,led0-mode = "error";
+			nordic,led1-mode = "charging";
+			nordic,led2-mode = "host";
+		};
+		
+		npm1300_charger: charger {
+			compatible = "nordic,npm1300-charger";
+			term-microvolt = <4150000>;
+			current-microamp = <720000>;
+			vbatlow-charge-enable;
+			charging-enable;
+		};
+	};
+};
+
